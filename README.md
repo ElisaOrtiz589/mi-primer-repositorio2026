@@ -1,2 +1,2 @@
-# mi-primer-repositorio2026
+# Mi primer README
 mi primer repositorio en GitHub para el curso de FreeCodeCamp
